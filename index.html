@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Simple Image Gallery</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <h1>Image Gallery</h1>
+
+  <div class="gallery">
+
+    <img src="https://via.placeholder.com/300x200?text=Image+1" alt="Image 1" onclick="openModal(this)">
+
+    <img src="https://via.placeholder.com/300x200?text=Image+2" alt="Image 2" onclick="openModal(this)">
+
+    <img src="https://via.placeholder.com/300x200?text=Image+3" alt="Image 3" onclick="openModal(this)">
+
+    <img src="https://via.placeholder.com/300x200?text=Image+4" alt="Image 4" onclick="openModal(this)">
+
+  </div>
+
+  <!-- Modal -->
+
+  <div id="modal" class="modal" onclick="closeModal()">
+
+    <span class="close">&times;</span>
+
+    <img class="modal-content" id="modalImg">
+
+    <div id="caption"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
